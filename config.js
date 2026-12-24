@@ -10,7 +10,7 @@ const environments = {
   prod: {
     OFFICE_LAT: 28.71071209750877,
     OFFICE_LNG: 77.08043731016102,
-    MAX_DISTANCE_METERS: 200
+    MAX_DISTANCE_METERS: 50
   }
 };
 
